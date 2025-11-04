@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\points\Ejercicios\bin\Debug\Ejercicios.exe.config
+C:\Users\User\Desktop\points\Ejercicios\bin\Debug\Ejercicios.exe
+C:\Users\User\Desktop\points\Ejercicios\bin\Debug\Ejercicios.pdb
+C:\Users\User\Desktop\points\Ejercicios\obj\Debug\Ejercicios.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\points\Ejercicios\obj\Debug\Ejercicios.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\points\Ejercicios\obj\Debug\Ejercicios.exe
+C:\Users\User\Desktop\points\Ejercicios\obj\Debug\Ejercicios.pdb
+C:\Users\User\Desktop\points\Ejercicios\obj\Debug\Ejercicios.exe.config

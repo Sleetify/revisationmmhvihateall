@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\points\Ejer2C#\bin\Debug\Ejer2C#.exe.config
+C:\Users\User\Desktop\points\Ejer2C#\bin\Debug\Ejer2C#.exe
+C:\Users\User\Desktop\points\Ejer2C#\bin\Debug\Ejer2C#.pdb
+C:\Users\User\Desktop\points\Ejer2C#\obj\Debug\Ejer2C#.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\points\Ejer2C#\obj\Debug\Ejer2C#.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\points\Ejer2C#\obj\Debug\Ejer2C#.exe
+C:\Users\User\Desktop\points\Ejer2C#\obj\Debug\Ejer2C#.pdb
+C:\Users\User\Desktop\points\Ejer2C#\obj\Debug\Ejer2C#.exe.config

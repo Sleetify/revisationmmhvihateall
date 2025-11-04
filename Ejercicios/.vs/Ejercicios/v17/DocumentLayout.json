@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\points\\Ejercicios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C2F084C-E76B-4F31-AA8A-4323733F6FB1}|..\\Ejercicios_py\\Ejercicios_py.pyproj|C:\\Users\\User\\Desktop\\points\\Ejercicios_py\\Ejercicios_py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9138AD-AB1D-4E8F-A950-F22CDDA131E4}|..\\Ejer2C#\\Ejer2C#.csproj|c:\\users\\user\\desktop\\points\\ejer2c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76B7D08F-DAD8-4997-84AA-C974AABED10F}|..\\Eje3C#\\Eje3C#.csproj|c:\\users\\user\\desktop\\points\\eje3c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80D4B980-220B-4322-8873-842802FDDCB6}|..\\Ejer3Py\\Ejer3Py.pyproj|C:\\Users\\User\\Desktop\\points\\Ejer3Py\\Ejer3Py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B76B47-BB8A-424B-8EBF-395C1DA79849}|..\\Ejer4C#\\Ejer4C#.csproj|c:\\users\\user\\desktop\\points\\ejer4c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{560B49C3-839D-4270-B3F1-C18AC5657858}|..\\Ejer2Py\\Ejer2Py.pyproj|C:\\Users\\User\\Desktop\\points\\Ejer2Py\\Ejer2Py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC2A16BE-92DF-4728-8803-43564B20CBFB}|..\\Ejer4Py\\Ejer4Py.pyproj|C:\\Users\\User\\Desktop\\points\\Ejer4Py\\Ejer4Py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870A6D55-1AAA-4277-992E-D19F92E8DE39}|..\\Ejer5Py\\Ejer5Py.pyproj|C:\\Users\\User\\Desktop\\points\\Ejer5Py\\Ejer5Py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51CC6597-DE1A-4A35-979E-D870263A39E3}|..\\Ejer5C#\\Ejer5C#.csproj|c:\\users\\user\\desktop\\points\\ejer5c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BFC952-49C0-45BB-BA75-4AA968433ECF}|Ejercicios.csproj|c:\\users\\user\\desktop\\points\\ejercicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BFC952-49C0-45BB-BA75-4AA968433ECF}|Ejercicios.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ejer5Py.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer5Py\\Ejer5Py.py",
+              "RelativeDocumentMoniker": "..\\Ejer5Py\\Ejer5Py.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer5Py\\Ejer5Py.py",
+              "RelativeToolTip": "..\\Ejer5Py\\Ejer5Py.py",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAMQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-04T21:52:23.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer5C#\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejer5C#\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer5C#\\Program.cs",
+              "RelativeToolTip": "..\\Ejer5C#\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAgwHUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:48:38.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ejer4Py.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer4Py\\Ejer4Py.py",
+              "RelativeDocumentMoniker": "..\\Ejer4Py\\Ejer4Py.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer4Py\\Ejer4Py.py",
+              "RelativeToolTip": "..\\Ejer4Py\\Ejer4Py.py",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwD0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-04T21:48:06.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer4C#\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejer4C#\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer4C#\\Program.cs",
+              "RelativeToolTip": "..\\Ejer4C#\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwD8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:45:30.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ejer3Py.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer3Py\\Ejer3Py.py",
+              "RelativeDocumentMoniker": "..\\Ejer3Py\\Ejer3Py.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer3Py\\Ejer3Py.py",
+              "RelativeToolTip": "..\\Ejer3Py\\Ejer3Py.py",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-04T21:44:18.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Eje3C#\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Eje3C#\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Eje3C#\\Program.cs",
+              "RelativeToolTip": "..\\Eje3C#\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:39:38.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ejer2Py.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer2Py\\Ejer2Py.py",
+              "RelativeDocumentMoniker": "..\\Ejer2Py\\Ejer2Py.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer2Py\\Ejer2Py.py",
+              "RelativeToolTip": "..\\Ejer2Py\\Ejer2Py.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-04T21:34:21.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejer2C#\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Ejer2C#\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejer2C#\\Program.cs",
+              "RelativeToolTip": "..\\Ejer2C#\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwDsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:31:00.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ejercicios_py.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejercicios_py\\Ejercicios_py.py",
+              "RelativeDocumentMoniker": "..\\Ejercicios_py\\Ejercicios_py.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejercicios_py\\Ejercicios_py.py",
+              "RelativeToolTip": "..\\Ejercicios_py\\Ejercicios_py.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-04T21:27:11.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\points\\Ejercicios\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\points\\Ejercicios\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:26:28.448Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\points\Eje3C#\bin\Debug\Eje3C#.exe.config
+C:\Users\User\Desktop\points\Eje3C#\bin\Debug\Eje3C#.exe
+C:\Users\User\Desktop\points\Eje3C#\bin\Debug\Eje3C#.pdb
+C:\Users\User\Desktop\points\Eje3C#\obj\Debug\Eje3C#.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\points\Eje3C#\obj\Debug\Eje3C#.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\points\Eje3C#\obj\Debug\Eje3C#.exe
+C:\Users\User\Desktop\points\Eje3C#\obj\Debug\Eje3C#.pdb
+C:\Users\User\Desktop\points\Eje3C#\obj\Debug\Eje3C#.exe.config
