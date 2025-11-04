@@ -1,68 +1,46 @@
-def buscar_estudiante(estudiantes, nombre):
-    """Busca un estudiante y retorna su posición."""
-    for i in range(len(estudiantes)):
-        if estudiantes[i] == nombre:
-            return i
-    return -1
+estudiante = ["Juan", "Maria", "Pedro", "Auna", "Luis"]
+promedio = [15.5, 17.0, 12.5, 18.5, 14.0]
 
-def validar_promedio():
-    """Valida que el promedio esté entre 0 y 20."""
-    while True:
-        try:
-            promedio = float(input("Ingrese el nuevo promedio (0-20): "))
-            if 0 <= promedio <= 20:
-                return promedio
-            else:
-                print("ERROR: El promedio debe estar entre 0 y 20.")
-                print()
-        except ValueError:
-            print("ERROR: Ingrese un número válido.")
-            print()
+print("=" * 50)
+print("MODIFICACION DE PROMEDIOS")
+print("=" * 50)
 
-def main():
-    # Declaración e inicialización de arreglos
-    estudiante = ["Juan", "María", "Pedro", "Ana", "Luis"]
-    promedio = [15.5, 17.0, 12.5, 18.5, 14.0]
+print("Estudiantes:")
+for i in range(5):
+    print(str(i + 1) + ". " + estudiante[i] + " - " + str(promedio[i]))
+print()
+
+nombre = input("Ingrese nombre del estudiante: ")
+
+encontrado = False
+posicion = -1
+
+for i in range(5):
+    if estudiante[i] == nombre:
+        encontrado = True
+        posicion = i
+        break
+
+if encontrado:
+    print("Estudiante encontrado: " + estudiante[posicion])
+    print("Promedio actual: " + str(promedio[posicion]))
     
-    print("=" * 50)
-    print("\tMODIFICACIÓN DE PROMEDIOS")
-    print("=" * 50)
+    valido = False
+    while not valido:
+        nuevo = float(input("Nuevo promedio (0-20): "))
+        
+        if nuevo >= 0 and nuevo <= 20:
+            promedio[posicion] = nuevo
+            valido = True
+            print("Promedio modificado")
+        else:
+            print("ERROR: Promedio debe estar entre 0 y 20")
     
-    # Mostrar estudiantes disponibles
-    print("Estudiantes registrados:")
-    for i in range(5):
-        print(f"{i + 1}. {estudiante[i]} - Promedio: {promedio[i]}")
     print()
-    
-    # Buscar estudiante
-    nombre_buscar = input("Ingrese el nombre del estudiante a buscar: ")
-    
-    posicion = buscar_estudiante(estudiante, nombre_buscar)
-    
-    if posicion != -1:
-        print(f"Estudiante encontrado: {estudiante[posicion]}")
-        print(f"Promedio actual: {promedio[posicion]}")
-        print()
-        
-        # Ingresar nuevo promedio con validación
-        nuevo_promedio = validar_promedio()
-        
-        promedio[posicion] = nuevo_promedio
-        print()
-        print("Promedio modificado exitosamente.")
-        
-        # Mostrar datos actualizados
-        print()
-        print("=" * 50)
-        print("\tDATOS ACTUALIZADOS")
-        print("=" * 50)
-        
-        for i in range(5):
-            print(f"{i + 1}. {estudiante[i]} - Promedio: {promedio[i]}")
-    else:
-        print("ERROR: Estudiante no encontrado.")
-    
-    print("=" * 50)
+    print("DATOS ACTUALIZADOS:")
+    for i in range(5):
+        print(str(i + 1) + ". " + estudiante[i] + " - " + str(promedio[i]))
+else:
+    print("ERROR: Estudiante no encontrado")
 
-if __name__ == "__main__":
-    main()
+print("=" * 50)

@@ -10,18 +10,15 @@ namespace Ejercicios
     {
         static void Main(string[] args)
         {
-            // Declaración e inicialización de arreglos
             double[] PrecioProducto = { 12.50, 15.60, 20.40, 13.80, 16.0 };
             int[] Cantidad = { 20, 40, 35, 30, 25 };
             double[] Total = new double[5];
 
-            // Cálculo de totales
             for (int i = 0; i < 5; i++)
             {
                 Total[i] = PrecioProducto[i] * Cantidad[i];
             }
 
-            // Mostrar resultados
             Console.WriteLine("===============================================");
             Console.WriteLine("\t\tREPORTE DE VENTAS");
             Console.WriteLine("===============================================");

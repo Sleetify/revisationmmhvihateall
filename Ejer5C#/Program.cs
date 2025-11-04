@@ -25,7 +25,6 @@ namespace Ejer5C_
             {
                 Console.WriteLine("--- Cliente " + (contador + 1) + " ---");
 
-                // Ingresar y validar DNI
                 string dniNuevo = "";
                 bool dniValido = false;
 
@@ -34,14 +33,12 @@ namespace Ejer5C_
                     Console.Write("Ingrese DNI (8 dígitos): ");
                     dniNuevo = Console.ReadLine();
 
-                    // Verificar longitud
                     if (dniNuevo.Length != 8)
                     {
                         Console.WriteLine("ERROR: El DNI debe tener 8 dígitos.");
                         continue;
                     }
                     
-                    // Verificar si ya existe
                     bool existe = false;
                     for (int i = 0; i < contador; i++)
                     {
@@ -62,7 +59,6 @@ namespace Ejer5C_
                     }
                 }
 
-                // Ingresar y validar Teléfono
                 string telefonoNuevo = "";
                 bool telefonoValido = false;
 
@@ -71,14 +67,12 @@ namespace Ejer5C_
                     Console.Write("Ingrese Teléfono (9 dígitos): ");
                     telefonoNuevo = Console.ReadLine();
 
-                    // Verificar longitud
                     if (telefonoNuevo.Length != 9)
                     {
                         Console.WriteLine("ERROR: El teléfono debe tener 9 dígitos.");
                         continue;
                     }
                     
-                    // Verificar si ya existe
                     bool existe = false;
                     for (int i = 0; i < contador; i++)
                     {
@@ -99,11 +93,9 @@ namespace Ejer5C_
                     }
                 }
 
-                // Ingresar Nombres
                 Console.Write("Ingrese Nombres completos: ");
                 string nombresNuevo = Console.ReadLine();
 
-                // Guardar datos
                 DNI[contador] = dniNuevo;
                 Telefono[contador] = telefonoNuevo;
                 Nombres[contador] = nombresNuevo;
@@ -112,7 +104,6 @@ namespace Ejer5C_
                 Console.WriteLine("Cliente registrado exitosamente.");
                 Console.WriteLine();
 
-                // Preguntar si desea continuar
                 if (contador < 10)
                 {
                     Console.Write("¿Desea registrar otro cliente? (S/N): ");
@@ -126,7 +117,6 @@ namespace Ejer5C_
                 }
             }
 
-            // Mostrar todos los clientes registrados
             Console.WriteLine("===============================================");
             Console.WriteLine("\tCLIENTES REGISTRADOS");
             Console.WriteLine("===============================================");

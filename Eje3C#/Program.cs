@@ -10,7 +10,6 @@ namespace Eje3C_
     {
         static void Main(string[] args)
         {
-            // Declaración e inicialización de arreglos
             string[] Estudiante = { "Juan", "María", "Pedro", "Ana", "Luis" };
             double[] Promedio = { 15.5, 17.0, 12.5, 18.5, 14.0 };
 
@@ -18,7 +17,6 @@ namespace Eje3C_
             Console.WriteLine("\tMODIFICACIÓN DE PROMEDIOS");
             Console.WriteLine("===============================================");
 
-            // Mostrar estudiantes disponibles
             Console.WriteLine("Estudiantes registrados:");
             for (int i = 0; i < 5; i++)
             {
@@ -26,7 +24,6 @@ namespace Eje3C_
             }
             Console.WriteLine();
 
-            // Buscar estudiante
             Console.Write("Ingrese el nombre del estudiante a buscar: ");
             string nombreBuscar = Console.ReadLine();
 
@@ -48,7 +45,6 @@ namespace Eje3C_
                 Console.WriteLine("Promedio actual: " + Promedio[posicion]);
                 Console.WriteLine();
 
-                // Ingresar nuevo promedio con validación
                 double nuevoPromedio = -1;
                 bool validado = false;
 
@@ -75,7 +71,6 @@ namespace Eje3C_
                 Console.ReadKey();
                 Console.Clear();
 
-                // Mostrar datos actualizados
                 Console.WriteLine();
                 Console.WriteLine("===============================================");
                 Console.WriteLine("\tDATOS ACTUALIZADOS");

@@ -1,62 +1,45 @@
-def buscar_estudiante(estudiantes, nombre, cantidad):
-    """Busca un estudiante y retorna su posición."""
-    for i in range(cantidad):
-        if estudiantes[i] == nombre:
-            return i
-    return -1
+estudiante = ["Juan", "Maria", "Pedro", "Ana", "Luis"]
+promedio = [15.5, 17.0, 12.5, 18.5, 14.0]
+cantidad = 5
 
-def eliminar_estudiante(estudiantes, promedios, posicion, cantidad):
-    """Elimina un estudiante desplazando elementos a la izquierda."""
+print("=" * 50)
+print("ELIMINACION DE ESTUDIANTES")
+print("=" * 50)
+
+print("Estudiantes:")
+for i in range(cantidad):
+    print(str(i + 1) + ". " + estudiante[i] + " - " + str(promedio[i]))
+print()
+
+nombre = input("Ingrese nombre del estudiante a eliminar: ")
+
+encontrado = False
+posicion = -1
+
+for i in range(cantidad):
+    if estudiante[i] == nombre:
+        encontrado = True
+        posicion = i
+        break
+
+if encontrado:
+    print("Estudiante encontrado: " + estudiante[posicion])
+    
     for j in range(posicion, cantidad - 1):
-        estudiantes[j] = estudiantes[j + 1]
-        promedios[j] = promedios[j + 1]
-    return cantidad - 1
-
-def main():
-    # Declaración e inicialización de arreglos
-    estudiante = ["Juan", "María", "Pedro", "Ana", "Luis"]
-    promedio = [15.5, 17.0, 12.5, 18.5, 14.0]
-    cantidad = 5
+        estudiante[j] = estudiante[j + 1]
+        promedio[j] = promedio[j + 1]
     
-    print("=" * 50)
-    print("\tELIMINACIÓN DE ESTUDIANTES")
-    print("=" * 50)
+    cantidad = cantidad - 1
+    print("Estudiante eliminado")
     
-    # Mostrar estudiantes disponibles
-    print("Estudiantes registrados:")
-    for i in range(cantidad):
-        print(f"{i + 1}. {estudiante[i]} - Promedio: {promedio[i]}")
     print()
-    
-    # Buscar estudiante
-    nombre_buscar = input("Ingrese el nombre del estudiante a eliminar: ")
-    
-    posicion = buscar_estudiante(estudiante, nombre_buscar, cantidad)
-    
-    if posicion != -1:
-        print(f"Estudiante encontrado: {estudiante[posicion]}")
-        print()
-        
-        # Eliminar estudiante
-        cantidad = eliminar_estudiante(estudiante, promedio, posicion, cantidad)
-        
-        print("Estudiante eliminado exitosamente.")
-        
-        # Mostrar datos actualizados
-        print()
-        print("=" * 50)
-        print("\tESTUDIANTES RESTANTES")
-        print("=" * 50)
-        
-        if cantidad > 0:
-            for i in range(cantidad):
-                print(f"{i + 1}. {estudiante[i]} - Promedio: {promedio[i]}")
-        else:
-            print("No hay estudiantes registrados.")
+    print("ESTUDIANTES RESTANTES:")
+    if cantidad > 0:
+        for i in range(cantidad):
+            print(str(i + 1) + ". " + estudiante[i] + " - " + str(promedio[i]))
     else:
-        print("ERROR: Estudiante no encontrado.")
-    
-    print("=" * 50)
+        print("No hay estudiantes")
+else:
+    print("ERROR: Estudiante no encontrado")
 
-if __name__ == "__main__":
-    main()
+print("=" * 50)

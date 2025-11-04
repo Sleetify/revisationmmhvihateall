@@ -10,7 +10,6 @@ namespace Ejer4C_
     {
         static void Main(string[] args)
         {
-            // Declaración e inicialización de arreglos
             string[] Estudiante = { "Juan", "María", "Pedro", "Ana", "Luis" };
             double[] Promedio = { 15.5, 17.0, 12.5, 18.5, 14.0 };
             int cantidad = 5;
@@ -19,7 +18,6 @@ namespace Ejer4C_
             Console.WriteLine("\tELIMINACIÓN DE ESTUDIANTES");
             Console.WriteLine("===============================================");
 
-            // Mostrar estudiantes disponibles
             Console.WriteLine("Estudiantes registrados:");
             for (int i = 0; i < cantidad; i++)
             {
@@ -27,7 +25,6 @@ namespace Ejer4C_
             }
             Console.WriteLine();
 
-            // Buscar estudiante
             Console.Write("Ingrese el nombre del estudiante a eliminar: ");
             string nombreBuscar = Console.ReadLine();
 
@@ -49,7 +46,6 @@ namespace Ejer4C_
                 Console.WriteLine("Estudiante encontrado: " + Estudiante[posicion]);
                 Console.WriteLine();
 
-                // Desplazar elementos a la izquierda
                 for (int j = posicion; j < cantidad - 1; j++)
                 {
                     Estudiante[j] = Estudiante[j + 1];
@@ -63,7 +59,6 @@ namespace Ejer4C_
                 Console.ReadKey();
                 Console.Clear();
 
-                // Mostrar datos actualizados
                 Console.WriteLine();
                 Console.WriteLine("===============================================");
                 Console.WriteLine("\tESTUDIANTES RESTANTES");

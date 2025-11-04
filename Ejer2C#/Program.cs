@@ -24,7 +24,6 @@ namespace Ejer2C_
                 Console.Write("Producto " + (contador + 1) + ": ");
                 string nombreProducto = Console.ReadLine();
 
-                // Verificar si el producto ya existe
                 bool existe = false;
                 for (int i = 0; i < contador; i++)
                 {
@@ -49,7 +48,6 @@ namespace Ejer2C_
                 }
             }
 
-            // Mostrar todos los productos registrados
             Console.Clear();
             Console.WriteLine("===============================================");
             Console.WriteLine("\tPRODUCTOS REGISTRADOS");
